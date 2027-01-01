@@ -80,10 +80,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@kurkle/color@npm:^0.3.0":
-  version: 0.3.4
-  resolution: "@kurkle/color@npm:0.3.4"
-  checksum: 10c0/0e9fd55c614b005c5f0c4c755bca19ec0293bc7513b4ea3ec1725234f9c2fa81afbc78156baf555c8b9cb0d305619253c3f5bca016067daeebb3d00ebb4ea683
+"@kurkle/color@npm:^0.6.6":
+  version: 0.6.7
+  resolution: "@kurkle/color@npm:0.6.7"
+  checksum: 10c0/beea6c8c6835636e69975d1fd1ccb5054606047e35271179ec82943763f82bb79ddb5366136618b5c141efc2e68a08f4432c2c6d1a9d3535d5e5c076b860a837
   languageName: node
   linkType: hard
 
@@ -1469,11 +1469,11 @@ __metadata:
   linkType: hard
 
 "chart.js@npm:^4.5.0":
-  version: 4.5.0
-  resolution: "chart.js@npm:4.5.0"
+  version: 4.6.5
+  resolution: "chart.js@npm:4.6.5"
   dependencies:
-    "@kurkle/color": "npm:^0.3.0"
-  checksum: 10c0/f12c7f9a238ee7ce6d3f7111628e9daba86bb8ff8e54cfe63525fde6ded9003c72c4c8d2c7d5702539dc0aff7e682dfec058660ade8d03a970da002656d4ac91
+    "@kurkle/color": "npm:^0.6.6"
+  checksum: 10c0/1571760041194d6716b7e2576f6501b08c6504f68f30c4a2563dea68c42e6df70cf6540a66e380118999d5c8ee7efc252e7f4affbf17b8d6c297bf7a530a9731
   languageName: node
   linkType: hard
 
